@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>손깍지 끼기</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+
+    <div class="photo-wrapper">
+      <div class="slider-column">
+        <div class="slider-track-wrapper" id="sliderWrapper">
+          <div class="slider-track" id="sliderTrack"></div>
+        </div>
+        <div class="slider-dots" id="sliderDots"></div>
+        <div class="hearts-container" id="heartsContainer"></div>
+      </div>
+      <button class="add-slide-btn" id="addSlideBtn">＋</button>
+    </div>
+
+    <div class="hand-section">
+      <p class="hand-hint">손잡아보자 💕</p>
+      <img
+        id="handImg"
+        src="images/hand_open.png"
+        alt="손바닥"
+        class="hand-img"
+        draggable="false"
+      />
+    </div>
+
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
